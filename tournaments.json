@@ -1,0 +1,1473 @@
+{
+    "schemaVersion":  1,
+    "checkedAt":  "2026-12-24T19:44:39Z",
+    "updatedAt":  "2026-12-24T19:44:39Z",
+    "source":  "baseline-seed",
+    "leagues":  [
+                    {
+                        "id":  "baseball-city",
+                        "name":  "Baseball City St. Pete",
+                        "abbr":  "BCSP",
+                        "badgeClass":  "badge-cyan",
+                        "officialUrl":  "https://www.stpete.org/",
+                        "rulesUrl":  "https://www.stpete.org/",
+                        "note":  "",
+                        "summary":  "St. Petersburg municipal athletic complex hosting regional winter opens and spring youth classics.",
+                        "rules":  {
+                                      "general":  [
+                                                      "Tournament rules follow the hosting sanctioning body posted in each weekend packet.",
+                                                      "Check official complex postings for gate fees, warm-up areas, and cooler policies."
+                                                  ],
+                                      "pitching":  [
+                                                       "Pitching limits follow the hosting event\u0027s age-group chart (innings or pitch count).",
+                                                       "Coaches must verify pitched outs/innings with the field director after every game."
+                                                   ],
+                                      "bats":  [
+                                                   "Youth events generally permit USSSA 1.15 BPF or USA Baseball stamped bats; HS events require BBCOR (-3)."
+                                               ],
+                                      "timing":  [
+                                                     "Standard 6-inning youth games with time limits and mercy rules set per tournament bracket."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "bc-jan-16-open",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "Gulf Coast Winter Open",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "Baseball City St. Pete",
+                                                "city":  "St. Petersburg, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "9U–14U",
+                                                "fee":  "$325",
+                                                "sourceUrl":  "https://www.stpete.org/"
+                                            },
+                                            {
+                                                "id":  "bc-jan-30-classic",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "St. Pete Bayfront Classic",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Baseball City St. Pete",
+                                                "city":  "St. Petersburg, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "8U–14U",
+                                                "fee":  "$350",
+                                                "sourceUrl":  "https://www.stpete.org/"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "gameday-usa",
+                        "name":  "Game Day USA / Grand Slam",
+                        "abbr":  "GD",
+                        "badgeClass":  "badge-orange",
+                        "officialUrl":  "https://www.gamedayusa.com/",
+                        "rulesUrl":  "https://www.gamedayusa.com/",
+                        "note":  "",
+                        "summary":  "Regional showcases and individual/team tournament series across Florida complexes.",
+                        "rules":  {
+                                      "general":  [
+                                                      "Junior All-American Games is an individual-player showcase event (not a standard travel team entry).",
+                                                      "Players are assigned to showcase squads with structured games and evaluations."
+                                                  ],
+                                      "pitching":  [
+                                                       "Event-specific pitch-count and innings limits are posted at check-in for each showcase session."
+                                                   ],
+                                      "bats":  [
+                                                   "USSSA 1.15 BPF or USA Baseball stamped bats accepted for youth divisions; BBCOR (-3) for high school."
+                                               ],
+                                      "timing":  [
+                                                     "Standard game time limits apply to keep showcase fields on schedule."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "gd-jan-15-img",
+                                                "sortDate":  "2027-01-15",
+                                                "name":  "Junior All-American Games",
+                                                "dates":  "Jan 15–17, 2027",
+                                                "venue":  "IMG Academy",
+                                                "city":  "Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Individual Event",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.gamedayusa.com/"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "gsa",
+                        "name":  "Global Sports Alliance (GSA)",
+                        "abbr":  "GSA",
+                        "badgeClass":  "badge-emerald",
+                        "officialUrl":  "https://play.gsabaseball.org/",
+                        "rulesUrl":  "https://play.gsabaseball.org/",
+                        "note":  "",
+                        "summary":  "Active in Plant City, Seminole, and Tampa Bay with league play weekends, NITs, and World Series events.",
+                        "rules":  {
+                                      "general":  [
+                                                      "GSA follows NFHS base rules with youth-specific pitching, base distance, and courtesy runner rules.",
+                                                      "Teams must submit an online GSA roster prior to weekend play."
+                                                  ],
+                                      "pitching":  [
+                                                       "Pitchers are limited by GSA daily/weekend inning charts based on age division.",
+                                                       "1 out counts as 1/3 of an inning; verify innings logged after each game."
+                                                   ],
+                                      "bats":  [
+                                                   "USSSA 1.15 BPF or USA Baseball stamped bats are legal in youth divisions.",
+                                                   "BBCOR (-3) and solid wood bats are permitted."
+                                               ],
+                                      "timing":  [
+                                                     "Standard 10U games: 6 innings or time limit (typically 1 hr 30 min – 1 hr 40 min).",
+                                                     "Confirm exact run rules in the weekend director packet."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "gsa-jan-16-lp1",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "League Play Weekend #1",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-jan-23-topgun",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "Top Gun Challenge",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-jan-30-lp2",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "League Play Weekend #2",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-jan-30-kickoff",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Spring Kickoff",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Seminole Complex",
+                                                "city":  "Seminole, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-feb-06-slugfest",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Bases Loaded Slugfest",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-feb-13-presday",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "Presidents Day Challenge",
+                                                "dates":  "Feb 13–14, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-feb-20-manatee",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "Manatee County Mayhem",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Bradenton Area Complexes",
+                                                "city":  "Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-feb-20-woodbat",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "Wood Bat War",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-feb-27-supernit",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Central Florida Super NIT",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-mar-06-diamond",
+                                                "sortDate":  "2027-03-06",
+                                                "name":  "Diamond Clash",
+                                                "dates":  "Mar 6–7, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-mar-06-madness",
+                                                "sortDate":  "2027-03-06",
+                                                "name":  "March Madness Super Regional",
+                                                "dates":  "Mar 6–7, 2027",
+                                                "venue":  "Seminole Complex",
+                                                "city":  "Seminole, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-mar-13-shamrock",
+                                                "sortDate":  "2027-03-13",
+                                                "name":  "Shamrock Showdown",
+                                                "dates":  "Mar 13–14, 2027",
+                                                "venue":  "Bradenton Area Complexes",
+                                                "city":  "Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-mar-20-springbreak",
+                                                "sortDate":  "2027-03-20",
+                                                "name":  "Spring Break Classic",
+                                                "dates":  "Mar 20–21, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-mar-20-whispering",
+                                                "sortDate":  "2027-03-20",
+                                                "name":  "Whispering Pines Knockout",
+                                                "dates":  "Mar 20–21, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-03-grandslam",
+                                                "sortDate":  "2027-04-03",
+                                                "name":  "Grand Slam Super Regional",
+                                                "dates":  "Apr 3–4, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-10-sunshine",
+                                                "sortDate":  "2027-04-10",
+                                                "name":  "Sunshine Classic",
+                                                "dates":  "Apr 10–11, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-10-westcoast",
+                                                "sortDate":  "2027-04-10",
+                                                "name":  "West Coast Championship",
+                                                "dates":  "Apr 10–11, 2027",
+                                                "venue":  "Seminole Complex",
+                                                "city":  "Seminole, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-17-citrus",
+                                                "sortDate":  "2027-04-17",
+                                                "name":  "Citrus County Challenge",
+                                                "dates":  "Apr 17–18, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-17-tripleplay",
+                                                "sortDate":  "2027-04-17",
+                                                "name":  "Triple Play Classic",
+                                                "dates":  "Apr 17–18, 2027",
+                                                "venue":  "Bradenton Area Complexes",
+                                                "city":  "Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-24-aces",
+                                                "sortDate":  "2027-04-24",
+                                                "name":  "Battle Of The Aces",
+                                                "dates":  "Apr 24–25, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-apr-24-extreme",
+                                                "sortDate":  "2027-04-24",
+                                                "name":  "Extreme Challenge",
+                                                "dates":  "Apr 24–25, 2027",
+                                                "venue":  "Winter Haven Area Complexes",
+                                                "city":  "Winter Haven, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-01-state",
+                                                "sortDate":  "2027-05-01",
+                                                "name":  "Spring State Championship",
+                                                "dates":  "May 1–2, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-08-mothersday",
+                                                "sortDate":  "2027-05-08",
+                                                "name":  "Mothers Day NIT",
+                                                "dates":  "May 8–9, 2027",
+                                                "venue":  "Bradenton Area Complexes",
+                                                "city":  "Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-15-stars",
+                                                "sortDate":  "2027-05-15",
+                                                "name":  "Stars \u0026 Stripes Slugfest",
+                                                "dates":  "May 15–16, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-22-highheater",
+                                                "sortDate":  "2027-05-22",
+                                                "name":  "High Heater",
+                                                "dates":  "May 22–23, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-22-memorial",
+                                                "sortDate":  "2027-05-22",
+                                                "name":  "Memorial Day NIT",
+                                                "dates":  "May 22–23, 2027",
+                                                "venue":  "Seminole Complex",
+                                                "city":  "Seminole, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            },
+                                            {
+                                                "id":  "gsa-may-29-allstar",
+                                                "sortDate":  "2027-05-29",
+                                                "name":  "All-Star Warm Up",
+                                                "dates":  "May 29–30, 2027",
+                                                "venue":  "Plant City Sports Complex",
+                                                "city":  "Plant City, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.gsabaseball.org/"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "gob",
+                        "name":  "Greater Orlando Baseball (GOB)",
+                        "abbr":  "GOB",
+                        "badgeClass":  "badge-amber",
+                        "officialUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer",
+                        "rulesUrl":  "https://www.greaterorlandobaseball.com/",
+                        "note":  "",
+                        "summary":  "Central Florida operator running 4-game guarantee weekends with Open \u0026 Closed base divisions.",
+                        "rules":  {
+                                      "general":  [
+                                                      "Standard 4-game guarantee (4GG) format for weekend tournaments.",
+                                                      "Offers both Open Base and Closed Base subdivisions—confirm division before lineup exchange."
+                                                  ],
+                                      "pitching":  [
+                                                       "Pitching limits vary by age group and tournament packet; coaches must track outs/innings accurately.",
+                                                       "No re-entry as a pitcher in the same game once removed from the mound."
+                                                   ],
+                                      "bats":  [
+                                                   "USSSA 1.15 BPF and USA Baseball stamped bats accepted for youth play.",
+                                                   "High School divisions follow NFHS / BBCOR (-3) rules."
+                                               ],
+                                      "timing":  [
+                                                     "Standard time limits apply in pool and bracket play.",
+                                                     "Mercy / run rules apply after innings 3, 4, and 5 to keep schedules on track."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "gob-jan-09-batbash",
+                                                "sortDate":  "2027-01-09",
+                                                "name":  "New Year\u0027s Bat Bash",
+                                                "dates":  "Jan 9–10, 2027",
+                                                "venue":  "Altamonte Springs / Sanford Complexes",
+                                                "city":  "Altamonte Springs / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-jan-16-battle",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "Battle of the Bats",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "Altamonte Springs / Sanford Complexes",
+                                                "city":  "Altamonte Springs / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.greaterorlandobaseball.com/"
+                                            },
+                                            {
+                                                "id":  "gob-jan-23-winterbat",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "Winter Bat Games",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "Apopka Area Complexes",
+                                                "city":  "Apopka, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-jan-30-warmup",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Winter Warm Up",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "New Smyrna Beach / Sanford Complexes",
+                                                "city":  "New Smyrna Beach / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-feb-06-cupid",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Cupid\u0027s Invitational",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Altamonte Springs Complexes",
+                                                "city":  "Altamonte Springs, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-feb-13-superbowl",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "Superbowl Spectacular",
+                                                "dates":  "Feb 13–14, 2027",
+                                                "venue":  "New Smyrna Beach / Sanford Complexes",
+                                                "city":  "New Smyrna Beach / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-feb-20-king",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "King of Diamonds",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Altamonte Springs / Sanford Complexes",
+                                                "city":  "Altamonte Springs / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-feb-27-grandslam",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Grand Slam Games",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Apopka Area Complexes",
+                                                "city":  "Apopka, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-mar-06-mayhem",
+                                                "sortDate":  "2027-03-06",
+                                                "name":  "March Mayhem",
+                                                "dates":  "Mar 6–7, 2027",
+                                                "venue":  "Leesburg / Altamonte Complexes",
+                                                "city":  "Leesburg / Altamonte, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-mar-13-gold",
+                                                "sortDate":  "2027-03-13",
+                                                "name":  "Find the Gold",
+                                                "dates":  "Mar 13–14, 2027",
+                                                "venue":  "New Smyrna Beach / Sanford Complexes",
+                                                "city":  "New Smyrna Beach / Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-mar-20-springbreak",
+                                                "sortDate":  "2027-03-20",
+                                                "name":  "Spring Break Classic",
+                                                "dates":  "Mar 20–21, 2027",
+                                                "venue":  "Leesburg Area Complexes",
+                                                "city":  "Leesburg, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-apr-03-cflchamp",
+                                                "sortDate":  "2027-04-03",
+                                                "name":  "Central Florida Championship",
+                                                "dates":  "Apr 3–4, 2027",
+                                                "venue":  "New Smyrna Beach Complexes",
+                                                "city":  "New Smyrna Beach, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-apr-10-praise",
+                                                "sortDate":  "2027-04-10",
+                                                "name":  "Praise the King",
+                                                "dates":  "Apr 10–11, 2027",
+                                                "venue":  "Altamonte Springs Complexes",
+                                                "city":  "Altamonte Springs, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-apr-17-flstate",
+                                                "sortDate":  "2027-04-17",
+                                                "name":  "Florida State Championship",
+                                                "dates":  "Apr 17–18, 2027",
+                                                "venue":  "Leesburg Area Complexes",
+                                                "city":  "Leesburg, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-apr-24-slugfest",
+                                                "sortDate":  "2027-04-24",
+                                                "name":  "Spring Slugfest",
+                                                "dates":  "Apr 24–25, 2027",
+                                                "venue":  "Altamonte Springs Complexes",
+                                                "city":  "Altamonte Springs, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-may-01-empire",
+                                                "sortDate":  "2027-05-01",
+                                                "name":  "Empire Strikes Out",
+                                                "dates":  "May 1–2, 2027",
+                                                "venue":  "Apopka Area Complexes",
+                                                "city":  "Apopka, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-may-22-beastmode",
+                                                "sortDate":  "2027-05-22",
+                                                "name":  "Beast Mode",
+                                                "dates":  "May 22–23, 2027",
+                                                "venue":  "New Smyrna Beach Complexes",
+                                                "city":  "New Smyrna Beach, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            },
+                                            {
+                                                "id":  "gob-may-29-memorial",
+                                                "sortDate":  "2027-05-29",
+                                                "name":  "Memorial Day Madness",
+                                                "dates":  "May 29–30, 2027",
+                                                "venue":  "Leesburg Area Complexes",
+                                                "city":  "Leesburg, FL",
+                                                "region":  "Central",
+                                                "ages":  "7U–14U \u0026 HS",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "ncs",
+                        "name":  "National Championship Sports (NCS)",
+                        "abbr":  "NCS",
+                        "badgeClass":  "badge-rose",
+                        "officialUrl":  "https://playncs.com/baseball/Events?countryState=US-FL",
+                        "rulesUrl":  "https://playncs.com/baseball",
+                        "note":  "",
+                        "summary":  "National sanctioning body hosting 6U–18U weekend events across South and Central Florida.",
+                        "rules":  {
+                                      "general":  [
+                                                      "NCS utilizes NFHS baseball rules as the foundation with youth adaptations.",
+                                                      "No metal spikes allowed for 12U and younger divisions."
+                                                  ],
+                                      "pitching":  [
+                                                       "Inning-based pitching limits enforced by age group.",
+                                                       "Once removed from the mound, a pitcher may not re-enter as a pitcher in the same game."
+                                                   ],
+                                      "bats":  [
+                                                   "USSSA 1.15 BPF and USA Baseball bats accepted in standard youth divisions.",
+                                                   "Wood-bat events require solid wood or approved composite wood bats."
+                                               ],
+                                      "timing":  [
+                                                     "6-inning games for 10U with a time limit (typically 1 hr 40 min – 1 hr 45 min).",
+                                                     "Standard mercy/run rules apply."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "ncs-jan-08-miami",
+                                                "sortDate":  "2027-01-08",
+                                                "name":  "NCS New Year\u0027s Slam",
+                                                "dates":  "Jan 8–10, 2027",
+                                                "venue":  "Palmer Park / South Miami Complexes",
+                                                "city":  "Miami, FL",
+                                                "region":  "South FL",
+                                                "ages":  "6U–11U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://playncs.com/baseball/Events?countryState=US-FL"
+                                            },
+                                            {
+                                                "id":  "ncs-jan-14-woodbat",
+                                                "sortDate":  "2027-01-14",
+                                                "name":  "NCS Wood Bat Winterfest",
+                                                "dates":  "Jan 14–17, 2027",
+                                                "venue":  "Tamiami Park / Miami Area Complexes",
+                                                "city":  "Miami, FL",
+                                                "region":  "South FL",
+                                                "ages":  "6U–18U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://playncs.com/baseball/Events?countryState=US-FL"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "pg",
+                        "name":  "Perfect Game (PG)",
+                        "abbr":  "PG",
+                        "badgeClass":  "badge-indigo",
+                        "officialUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments",
+                        "rulesUrl":  "https://www.perfectgame.org/",
+                        "note":  "",
+                        "summary":  "Premier national youth \u0026 high school tournament organization with DiamondKast scoring.",
+                        "rules":  {
+                                      "general":  [
+                                                      "Verified PG rosters with age/birth-certificate compliance required.",
+                                                      "Metal cleats are prohibited in 12U and younger divisions."
+                                                  ],
+                                      "pitching":  [
+                                                       "Strict pitch-count and rest-day rules tracked through DiamondKast.",
+                                                       "Check the PG age-group pitch chart before Friday/Saturday pool play."
+                                                   ],
+                                      "bats":  [
+                                                   "Youth (12U \u0026 under): USSSA 1.15 BPF or USA Baseball stamp required.",
+                                                   "14U/HS divisions require BBCOR (-3) or wood per event designation."
+                                               ],
+                                      "timing":  [
+                                                     "Standard 10U games: 6 innings or 1 hr 40 min – 1 hr 45 min time limit.",
+                                                     "Typical run rules: 15 after 3, 10 after 4, 8 after 5."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "pg-jan-15-keywest",
+                                                "sortDate":  "2027-01-15",
+                                                "name":  "2027 PG East MLK Championship (9U–12U)",
+                                                "dates":  "Jan 15–18, 2027",
+                                                "venue":  "Key West Area Complexes",
+                                                "city":  "Key West, FL",
+                                                "region":  "South FL",
+                                                "ages":  "9U–12U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-jan-15-ftmyers",
+                                                "sortDate":  "2027-01-15",
+                                                "name":  "2027 PG East MLK Championship (13U–18U)",
+                                                "dates":  "Jan 15–18, 2027",
+                                                "venue":  "Fort Myers Area Complexes",
+                                                "city":  "Fort Myers, FL",
+                                                "region":  "South FL",
+                                                "ages":  "13U–18U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-feb-27-lakecity",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "2027 PG Lake City Spring Classic",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Lake City Sports Complex",
+                                                "city":  "Lake City, FL",
+                                                "region":  "North FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-mar-13-lakecity-q1",
+                                                "sortDate":  "2027-03-13",
+                                                "name":  "2027 PG National World Series Qualifier #1",
+                                                "dates":  "Mar 13–14, 2027",
+                                                "venue":  "Lake City Sports Complex",
+                                                "city":  "Lake City, FL",
+                                                "region":  "North FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-mar-19-nocatee",
+                                                "sortDate":  "2027-03-19",
+                                                "name":  "2027 PG North Florida Kickoff Classic",
+                                                "dates":  "Mar 19–21, 2027",
+                                                "venue":  "Nocatee Area Complexes",
+                                                "city":  "Nocatee, FL",
+                                                "region":  "North FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-apr-09-nocatee-nit",
+                                                "sortDate":  "2027-04-09",
+                                                "name":  "2027 PG North Florida Super Regional NIT",
+                                                "dates":  "Apr 9–11, 2027",
+                                                "venue":  "Nocatee Area Complexes",
+                                                "city":  "Nocatee, FL",
+                                                "region":  "North FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-apr-23-sanford-ws",
+                                                "sortDate":  "2027-04-23",
+                                                "name":  "2027 PG Spring World Series",
+                                                "dates":  "Apr 23–25, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "8U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-may-01-fwb-emerald",
+                                                "sortDate":  "2027-05-01",
+                                                "name":  "2027 PG Emerald Coast Showcase",
+                                                "dates":  "May 1–2, 2027",
+                                                "venue":  "Fort Walton Beach Complex",
+                                                "city":  "Fort Walton Beach, FL",
+                                                "region":  "Panhandle",
+                                                "ages":  "7U–13U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-may-01-lakecity-cross",
+                                                "sortDate":  "2027-05-01",
+                                                "name":  "2027 PG Crossroads Invitational",
+                                                "dates":  "May 1–2, 2027",
+                                                "venue":  "Lake City Sports Complex",
+                                                "city":  "Lake City, FL",
+                                                "region":  "North FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            },
+                                            {
+                                                "id":  "pg-may-15-fwb-turf",
+                                                "sortDate":  "2027-05-15",
+                                                "name":  "2027 PG Gulf Coast Turf Wars",
+                                                "dates":  "May 15–16, 2027",
+                                                "venue":  "Fort Walton Beach Complex",
+                                                "city":  "Fort Walton Beach, FL",
+                                                "region":  "Panhandle",
+                                                "ages":  "7U–13U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.perfectgame.org/Schedule/?Type=Tournaments"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "pbr",
+                        "name":  "Prep Baseball Report (PBR) Florida",
+                        "abbr":  "PBR FL",
+                        "badgeClass":  "badge-purple",
+                        "officialUrl":  "https://tournaments.prepbaseballreport.com/",
+                        "rulesUrl":  "https://tournaments.prepbaseballreport.com/",
+                        "note":  "",
+                        "summary":  "Florida preseason classics, scouting events, and youth/high school showcase tournaments.",
+                        "rules":  {
+                                      "general":  [
+                                                      "NFHS rules apply for High School classics; youth adaptations apply for younger divisions.",
+                                                      "Check-in schedules and field assignments are posted directly on the PBR event schedule."
+                                                  ],
+                                      "pitching":  [
+                                                       "Strict pitch-count management applies for preseason outings and showcase weekends."
+                                                   ],
+                                      "bats":  [
+                                                   "High school classic events require BBCOR (-3) stamped bats; youth divisions permit USSSA 1.15 BPF."
+                                               ],
+                                      "timing":  [
+                                                     "Follow individual game-time limits posted on the official tournament bracket sheet."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "pbr-jan-16-sanford",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "PBR FL Winter Kickoff Showcase",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "13U–18U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://tournaments.prepbaseballreport.com/"
+                                            },
+                                            {
+                                                "id":  "pbr-jan-23-auburndale",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "PBR FL Preseason Classic",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "Lake Myrtle Sports Complex",
+                                                "city":  "Auburndale, FL",
+                                                "region":  "Central",
+                                                "ages":  "14U–18U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://tournaments.prepbaseballreport.com/"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "tcs",
+                        "name":  "Triple Crown Sports (TCS)",
+                        "abbr":  "TCS",
+                        "badgeClass":  "badge-slate",
+                        "officialUrl":  "https://www.triplecrownsports.com/",
+                        "rulesUrl":  "https://www.triplecrownsports.com/",
+                        "note":  "",
+                        "summary":  "Multi-day destination and spring-training-style championships in Clearwater and St. Petersburg.",
+                        "rules":  {
+                                      "general":  [
+                                                      "Multi-day championship events in Clearwater and St. Petersburg.",
+                                                      "Check official TCS event pages for exact roster lock and check-in windows."
+                                                  ],
+                                      "pitching":  [
+                                                       "Strict inning/pitch-limit charts apply to all multi-day TCS championships."
+                                                   ],
+                                      "bats":  [
+                                                   "USSSA 1.15 BPF or USA Baseball stamped bats for youth divisions; BBCOR (-3) for HS."
+                                               ],
+                                      "timing":  [
+                                                     "See official TCS event page for full schedule and bracket rules."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "tcs-feb-12-sunshine",
+                                                "sortDate":  "2027-02-12",
+                                                "name":  "Sunshine Classic",
+                                                "dates":  "Feb 12–15, 2027",
+                                                "venue":  "St. Petersburg Complexes",
+                                                "city":  "St. Petersburg, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "10U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.triplecrownsports.com/"
+                                            },
+                                            {
+                                                "id":  "tcs-mar-15-spring",
+                                                "sortDate":  "2027-03-15",
+                                                "name":  "FL Spring Championships",
+                                                "dates":  "Mar 15–21, 2027",
+                                                "venue":  "Clearwater / St. Petersburg Complexes",
+                                                "city":  "Clearwater / St. Petersburg, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "10U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://www.triplecrownsports.com/"
+                                            }
+                                        ]
+                    },
+                    {
+                        "id":  "usssa",
+                        "name":  "USSSA Florida",
+                        "abbr":  "USSSA",
+                        "badgeClass":  "badge-blue",
+                        "officialUrl":  "https://flbaseball.usssa.com/events/",
+                        "rulesUrl":  "https://flbaseball.usssa.com/",
+                        "note":  "",
+                        "summary":  "Largest youth travel baseball sanctioning body in Florida (7U–14U+ divisions).",
+                        "rules":  {
+                                      "general":  [
+                                                      "Open bases / lead-offs apply for 9U and up in standard USSSA division play.",
+                                                      "Teams may bat 9, 10 (with EH), or roster bat in most pool/bracket formats."
+                                                  ],
+                                      "pitching":  [
+                                                       "10U typical max: 3 innings for 1-day or 6 innings over a 2-day tournament (verify current chart).",
+                                                       "1 out = 1/3 inning pitched; pitcher removed from the mound may not return to pitch in the same game."
+                                                   ],
+                                      "bats":  [
+                                                   "Youth bats (through 14U) must bear the USSSA 1.15 BPF thumbprint stamp (or USA Baseball stamp).",
+                                                   "BBCOR (-3) and wood bats are permitted."
+                                               ],
+                                      "timing":  [
+                                                     "Standard 10U game length: 6 innings or 1 hr 40 min – 1 hr 45 min no new inning.",
+                                                     "Typical run rules: 15 after 3 innings, 8 after 4 innings."
+                                                 ]
+                                  },
+                        "lastSyncedAt":  "2026-12-24T19:44:39Z",
+                        "syncStatus":  "seed",
+                        "tournaments":  [
+                                            {
+                                                "id":  "usssa-ripken",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "11U/12U Ripken Nationals Qualifier",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "Sprowls Horizon Park",
+                                                "city":  "Pinellas Park, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "11U–12U",
+                                                "fee":  "$795",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-cfl-warmup",
+                                                "sortDate":  "2027-01-16",
+                                                "name":  "CFL USSSA Winter Warm Up",
+                                                "dates":  "Jan 16–17, 2027",
+                                                "venue":  "Apopka Area Complexes",
+                                                "city":  "Apopka, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "$175–$275",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-sprowls-warmup",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "Sprowls Horizon Winter Warm Up",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "Sprowls Horizon Park",
+                                                "city":  "Pinellas Park, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "9U–12U",
+                                                "fee":  "$275–$300",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-cfl-classic",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "CFL USSSA Winter Classic",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "New Smyrna / Ocoee Complexes",
+                                                "city":  "New Smyrna / Ocoee, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-kickoff",
+                                                "sortDate":  "2027-01-23",
+                                                "name":  "Kick Off Classic",
+                                                "dates":  "Jan 23–24, 2027",
+                                                "venue":  "Sarasota / Bradenton Complexes",
+                                                "city":  "Sarasota / Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-snowball",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Snowball Fight 2K27",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Clearwater / Tampa Bay Area",
+                                                "city":  "Clearwater / Tampa Bay, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "$200–$375",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-cfl-gold-glove",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "CFL USSSA Gold Glove",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Apopka / Ocoee Complexes",
+                                                "city":  "Apopka / Ocoee, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-marucci-sanford",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Marucci Rckless Series #1 (Sanford)",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "11U–14U",
+                                                "fee":  "$300–$375",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-marucci-viera",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Marucci Rckless Series #1 (Viera)",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Space Coast Complex",
+                                                "city":  "Viera, FL",
+                                                "region":  "Space/Treasure Coast",
+                                                "ages":  "8U–10U",
+                                                "fee":  "$200–$250",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-bling-chain",
+                                                "sortDate":  "2027-01-30",
+                                                "name":  "Bling Chain Extravaganza",
+                                                "dates":  "Jan 30–31, 2027",
+                                                "venue":  "Sarasota / Bradenton Complexes",
+                                                "city":  "Sarasota / Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-viera",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Winter Nationals (Viera)",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Space Coast Complex",
+                                                "city":  "Viera, FL",
+                                                "region":  "Space/Treasure Coast",
+                                                "ages":  "8U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-sanford",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Winter Nationals (Sanford)",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-mardigras",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Mardi Gras Madness",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Sarasota / Bradenton Complexes",
+                                                "city":  "Sarasota / Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-beastmode",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "CFL USSSA Beast Mode NIT",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Apopka / New Smyrna Complexes",
+                                                "city":  "Apopka / New Smyrna, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-coralsprings",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Winter Warm-Up Double Points",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Coral Springs Sportsplex",
+                                                "city":  "Coral Springs, FL",
+                                                "region":  "South FL",
+                                                "ages":  "8U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-06-fwb",
+                                                "sortDate":  "2027-02-06",
+                                                "name":  "Snowball Fight",
+                                                "dates":  "Feb 6–7, 2027",
+                                                "venue":  "Fort Walton Beach Complex",
+                                                "city":  "Fort Walton Beach, FL",
+                                                "region":  "Panhandle",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-13-presday-viera",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "President\u0027s Day NIT",
+                                                "dates":  "Feb 13–15, 2027",
+                                                "venue":  "Space Coast Complex",
+                                                "city":  "Viera, FL",
+                                                "region":  "Space/Treasure Coast",
+                                                "ages":  "8U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-13-superbowl",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "Super Bowl Slam",
+                                                "dates":  "Feb 13–14, 2027",
+                                                "venue":  "Sarasota / Bradenton Complexes",
+                                                "city":  "Sarasota / Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-13-cfl-presday",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "CFL USSSA President\u0027s Day Challenge",
+                                                "dates":  "Feb 13–14, 2027",
+                                                "venue":  "Ormond / Ocoee Complexes",
+                                                "city":  "Ormond / Ocoee, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-13-jax",
+                                                "sortDate":  "2027-02-13",
+                                                "name":  "North Florida Spring Kickoff Classic",
+                                                "dates":  "Feb 13–14, 2027",
+                                                "venue":  "Jacksonville Area Complexes",
+                                                "city":  "Jacksonville, FL",
+                                                "region":  "North FL",
+                                                "ages":  "8U–15U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-20-ice",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "Ice Crystals Championship",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Sarasota / Bradenton Complexes",
+                                                "city":  "Sarasota / Bradenton, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-20-slugfest",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "CFL USSSA Slugfest",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Sorrento / Umatilla / Ocoee Complexes",
+                                                "city":  "Sorrento / Umatilla / Ocoee, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-20-psl",
+                                                "sortDate":  "2027-02-20",
+                                                "name":  "PSL Winter Warm Up",
+                                                "dates":  "Feb 20–21, 2027",
+                                                "venue":  "Port St. Lucie Area Complexes",
+                                                "city":  "Port St. Lucie, FL",
+                                                "region":  "Space/Treasure Coast",
+                                                "ages":  "8U–13U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-26-ua",
+                                                "sortDate":  "2027-02-26",
+                                                "name":  "Under Armour Championship Series",
+                                                "dates":  "Feb 26–28, 2027",
+                                                "venue":  "South Florida Complexes",
+                                                "city":  "South Florida, FL",
+                                                "region":  "South FL",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-27-ripken",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Ripken Nationals 11U \u0026 12U",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "11U–12U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-27-whispering",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Whispering Pines Winter Wind Up",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "9U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-27-clearwater",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Clearwater Clash NIT 6",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Clearwater / Tampa Bay Complexes",
+                                                "city":  "Clearwater, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "7U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-27-aaa",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "A/AA Kickoff Classic",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "Sprowls Horizon Park",
+                                                "city":  "Pinellas Park, FL",
+                                                "region":  "Tampa Bay",
+                                                "ages":  "9U–12U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-feb-27-boombah",
+                                                "sortDate":  "2027-02-27",
+                                                "name":  "Boombah Golden Glove Championship",
+                                                "dates":  "Feb 27–28, 2027",
+                                                "venue":  "BOOMBAH Sports Complex",
+                                                "city":  "Sanford, FL",
+                                                "region":  "Central",
+                                                "ages":  "8U–14U",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-mar-06-newberry",
+                                                "sortDate":  "2027-03-06",
+                                                "name":  "N. Florida SUPER NIT",
+                                                "dates":  "Mar 6–7, 2027",
+                                                "venue":  "Champions Park",
+                                                "city":  "Newberry, FL",
+                                                "region":  "North FL",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-mar-13-inverness",
+                                                "sortDate":  "2027-03-13",
+                                                "name":  "Inverness Spring Kick-Off",
+                                                "dates":  "Mar 13–14, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-mar-20-lakecity",
+                                                "sortDate":  "2027-03-20",
+                                                "name":  "Lake City March Mania",
+                                                "dates":  "Mar 20–21, 2027",
+                                                "venue":  "Lake City Sports Complex",
+                                                "city":  "Lake City, FL",
+                                                "region":  "North FL",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-apr-10-looney",
+                                                "sortDate":  "2027-04-10",
+                                                "name":  "Looney Tunes Jam",
+                                                "dates":  "Apr 10–11, 2027",
+                                                "venue":  "Whispering Pines Park",
+                                                "city":  "Inverness, FL",
+                                                "region":  "Central",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-apr-17-belts",
+                                                "sortDate":  "2027-04-17",
+                                                "name":  "N. Florida Battle For The Belts",
+                                                "dates":  "Apr 17–18, 2027",
+                                                "venue":  "Lake City Sports Complex",
+                                                "city":  "Lake City, FL",
+                                                "region":  "North FL",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            },
+                                            {
+                                                "id":  "usssa-apr-24-academy",
+                                                "sortDate":  "2027-04-24",
+                                                "name":  "Academy Games",
+                                                "dates":  "Apr 24–25, 2027",
+                                                "venue":  "Champions Park",
+                                                "city":  "Newberry, FL",
+                                                "region":  "North FL",
+                                                "ages":  "Youth Travel",
+                                                "fee":  "",
+                                                "sourceUrl":  "https://flbaseball.usssa.com/events/"
+                                            }
+                                        ]
+                    }
+                ]
+}
