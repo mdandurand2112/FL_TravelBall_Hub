@@ -1729,7 +1729,7 @@
       <div class="brand-row">
         <div class="brand-text">
           <h1 class="brand-title">Florida <span>TravelBall Hub</span></h1>
-          <p class="brand-sub">Florida Statewide directory for tournaments and rules. Add teams or pool players to your own rosters.</p>
+          <p class="brand-sub">Florida Statewide directory for tournaments and rules. Add your teams, create rosters, and track pool players.</p>
         </div>
         <div class="header-logo-wrap">
           <img
