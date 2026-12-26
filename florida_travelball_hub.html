@@ -1282,6 +1282,267 @@
     .toast.toast-warn .toast-dot { background: #fbbf24; }
     .toast.toast-error .toast-dot { background: #fb7185; }
 
+    /* =====================================================================
+       AUTH ACCESS GATE & ACCOUNT BAR
+       ===================================================================== */
+    .auth-gate {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background-color: var(--navy-900);
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(16, 185, 129, 0.14), transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(37, 99, 235, 0.12), transparent 45%),
+        linear-gradient(45deg, rgba(255,255,255,0.025) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255,255,255,0.025) 25%, transparent 25%);
+      background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    }
+
+    .auth-card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .auth-card-head {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      color: #ffffff;
+      padding: 24px 24px 20px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .auth-logo {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 10px rgba(255, 255, 255, 0.16));
+    }
+
+    .auth-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .auth-title span { color: var(--emerald-400); }
+
+    .auth-mode-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.18);
+      color: var(--emerald-200);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+
+    .auth-sub {
+      margin: 2px 0 0 0;
+      font-size: 0.84rem;
+      color: var(--slate-300);
+      line-height: 1.4;
+    }
+
+    .auth-body {
+      padding: 20px 24px 24px 24px;
+    }
+
+    .auth-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--slate-100);
+      padding: 4px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .auth-tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--slate-600);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 9px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .auth-tab-btn.active {
+      background: #ffffff;
+      color: var(--navy-900);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .auth-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .auth-alert {
+      display: none;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+    .auth-alert.show { display: block; }
+    .auth-alert.error {
+      background: var(--rose-50);
+      color: var(--rose-700);
+      border: 1px solid var(--rose-200);
+    }
+    .auth-alert.success {
+      background: var(--emerald-50);
+      color: var(--emerald-700);
+      border: 1px solid var(--emerald-200);
+    }
+    .auth-alert.info {
+      background: var(--blue-50);
+      color: var(--blue-800);
+      border: 1px solid var(--blue-100);
+    }
+
+    .auth-link-btn {
+      background: transparent;
+      border: none;
+      color: var(--emerald-700);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: center;
+    }
+    .auth-link-btn:hover { text-decoration: underline; }
+
+    .account-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.8rem;
+    }
+
+    .account-strip-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .cloud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--slate-200);
+      font-size: 0.74rem;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cloud-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--emerald-400);
+      flex-shrink: 0;
+    }
+    .cloud-dot.saving { background: #60a5fa; animation: syncPulse 1s ease-in-out infinite; }
+    .cloud-dot.error { background: #fb7185; }
+
+    .account-strip-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .header-action-btn {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      min-height: 34px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease;
+    }
+    .header-action-btn:hover { background: rgba(255, 255, 255, 0.16); }
+
+    .admin-pill {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      background: var(--emerald-500);
+      color: var(--navy-950);
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    .account-section {
+      border-top: 1px solid var(--slate-200);
+      padding-top: 14px;
+      margin-top: 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .invite-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      font-size: 0.82rem;
+    }
+    .invite-row-info {
+      min-width: 0;
+      flex: 1;
+    }
+    .invite-row-email {
+      font-weight: 700;
+      color: var(--navy-900);
+      word-break: break-all;
+    }
+    .invite-row-meta {
+      font-size: 0.74rem;
+      color: var(--slate-500);
+    }
+
     @media (max-width: 640px) {
       .search-input,
       .select-input,
@@ -1370,6 +1631,98 @@
 </head>
 <body>
 
+  <!-- AUTH ACCESS GATE (Shown until signed in & verified) -->
+  <div id="authGate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-card-head">
+        <img
+          src="logo.png"
+          width="72"
+          height="72"
+          decoding="async"
+          alt="Florida TravelBall Hub Logo"
+          class="auth-logo"
+          onerror="this.style.display='none';"
+        />
+        <h1 class="auth-title">Florida <span>TravelBall Hub</span></h1>
+        <span id="authModeBadge" class="auth-mode-badge">Invite-Only Access</span>
+        <p id="authModeSubtitle" class="auth-sub">Sign in to access tournament schedules and sync your rosters across any browser.</p>
+      </div>
+
+      <div class="auth-body">
+        <div id="authAlert" class="auth-alert" role="alert"></div>
+
+        <div id="authLoadingState" style="text-align:center; padding: 18px 0; color: var(--slate-500); font-size:0.9rem; font-weight:600;">
+          Checking your session...
+        </div>
+
+        <div id="authMainViews" style="display:none;">
+          <div class="auth-tabs" role="tablist" aria-label="Account Mode">
+            <button id="tabBtnSignIn" type="button" role="tab" aria-selected="true" class="auth-tab-btn active" data-auth-tab="signin">Sign In</button>
+            <button id="tabBtnSignUp" type="button" role="tab" aria-selected="false" class="auth-tab-btn" data-auth-tab="signup">Activate Invite</button>
+          </div>
+
+          <!-- Sign In Form -->
+          <form id="signInForm" class="auth-form">
+            <div>
+              <label class="field-label" for="signInEmail">Email Address</label>
+              <input id="signInEmail" class="text-input" type="email" required autocomplete="email" placeholder="coach@example.com" />
+            </div>
+            <div>
+              <label class="field-label" for="signInPassword">Password</label>
+              <input id="signInPassword" class="text-input" type="password" required autocomplete="current-password" placeholder="Enter your password" />
+            </div>
+            <button id="btnSignInSubmit" type="submit" class="btn btn-primary btn-full">Sign In</button>
+            <button id="btnShowReset" type="button" class="auth-link-btn">Forgot your password?</button>
+          </form>
+
+          <!-- Activate Invite / Create Account Form -->
+          <form id="signUpForm" class="auth-form" style="display:none;">
+            <div>
+              <label class="field-label" for="signUpName">Display Name</label>
+              <input id="signUpName" class="text-input" type="text" required autocomplete="name" placeholder="e.g., Coach Mike" />
+            </div>
+            <div>
+              <label class="field-label" for="signUpEmail">Invited Email Address</label>
+              <input id="signUpEmail" class="text-input" type="email" required autocomplete="email" placeholder="coach@example.com" />
+            </div>
+            <div>
+              <label class="field-label" for="signUpPassword">Create Password (min 8 characters)</label>
+              <input id="signUpPassword" class="text-input" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" />
+            </div>
+            <button id="btnSignUpSubmit" type="submit" class="btn btn-navy btn-full">Activate Account</button>
+            <p id="signUpHint" style="margin:2px 0 0 0; font-size:0.78rem; color:var(--slate-500); text-align:center;">
+              Only invited emails can access the app during invite-only testing.
+            </p>
+          </form>
+
+          <!-- Forgot Password Form -->
+          <form id="resetPasswordForm" class="auth-form" style="display:none;">
+            <div>
+              <label class="field-label" for="resetEmail">Account Email Address</label>
+              <input id="resetEmail" class="text-input" type="email" required autocomplete="email" placeholder="coach@example.com" />
+            </div>
+            <button id="btnResetSubmit" type="submit" class="btn btn-navy btn-full">Send Password Reset Link</button>
+            <button id="btnBackToSignIn" type="button" class="auth-link-btn">← Back to Sign In</button>
+          </form>
+
+          <!-- Set Password Form (for password recovery or Supabase Dashboard invite links) -->
+          <form id="setNewPasswordForm" class="auth-form" style="display:none;">
+            <p style="margin:0; font-size:0.86rem; color:var(--slate-700); font-weight:600;">Choose a new password for your account:</p>
+            <div>
+              <label class="field-label" for="newRecoveryPassword">New Password (min 8 characters)</label>
+              <input id="newRecoveryPassword" class="text-input" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" />
+            </div>
+            <button id="btnSetPasswordSubmit" type="submit" class="btn btn-primary btn-full">Save Password &amp; Continue</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTHENTICATED APPLICATION SHELL -->
+  <div id="appShell" style="display:none;">
+
   <!-- Header & Sticky Navigation -->
   <header class="app-header">
     <div class="header-inner">
@@ -1394,6 +1747,23 @@
             <path d="M58 42 C63 48 63 56 58 62" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 2"/>
             <path d="M74 42 C69 48 69 56 74 62" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 2"/>
           </svg>
+        </div>
+      </div>
+
+      <div class="account-strip">
+        <div class="account-strip-left">
+          <span id="cloudSyncPill" class="cloud-pill">
+            <span id="cloudSyncDot" class="cloud-dot" aria-hidden="true"></span>
+            <span id="cloudSyncText">Cloud synced</span>
+          </span>
+          <span id="headerUserLabel" style="color:var(--slate-300); font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:220px;"></span>
+        </div>
+        <div class="account-strip-actions">
+          <button id="btnOpenAccount" type="button" class="header-action-btn">
+            <span>Profile</span>
+            <span id="headerAdminPill" class="admin-pill" style="display:none;">Admin</span>
+          </button>
+          <button id="btnQuickSignOut" type="button" class="header-action-btn">Sign Out</button>
         </div>
       </div>
     </div>
@@ -1708,6 +2078,71 @@
     </div>
   </div>
 
+  <!-- MODAL: Account Profile & Admin Invites -->
+  <div id="accountModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+    <div class="modal-box" style="max-width: 520px;">
+      <div class="modal-head">
+        <h3 id="accountModalTitle" class="modal-title">Account &amp; Profile</h3>
+        <button type="button" class="modal-close" data-close="accountModal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-form">
+        <div style="background:var(--slate-50); border:1px solid var(--slate-200); border-radius:10px; padding:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <div>
+            <div id="acctEmailDisplay" style="font-weight:800; font-size:0.9rem; color:var(--navy-900);"></div>
+            <div id="acctSyncMeta" style="font-size:0.78rem; color:var(--slate-500);">Synced across all browsers</div>
+          </div>
+          <button id="btnForceCloudSync" type="button" class="btn-mini">Sync Now</button>
+        </div>
+
+        <form id="profileNameForm" style="display:flex; flex-direction:column; gap:8px;">
+          <label class="field-label" for="profileDisplayName">Display Name</label>
+          <div style="display:flex; gap:8px;">
+            <input id="profileDisplayName" class="text-input" type="text" placeholder="e.g., Coach Mike" />
+            <button type="submit" class="btn btn-primary" style="flex-shrink:0;">Save</button>
+          </div>
+        </form>
+
+        <form id="changePasswordForm" class="account-section">
+          <div class="section-kicker" style="margin:0;">Change Password</div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <input id="accountNewPassword" class="text-input" type="password" minlength="8" placeholder="New password (min 8 chars)" style="flex:1; min-width:180px;" />
+            <button type="submit" class="btn btn-outline">Update Password</button>
+          </div>
+        </form>
+
+        <!-- Admin-Only Invite Management -->
+        <div id="adminInvitesPanel" class="account-section" style="display:none;">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+            <div class="section-kicker" style="margin:0; color:var(--navy-900);">Admin: Access &amp; Invites</div>
+            <button id="btnToggleInviteMode" type="button" class="btn-mini">Mode: Invite-Only</button>
+          </div>
+          <p style="margin:0; font-size:0.78rem; color:var(--slate-500);">
+            Add emails below so invited testers can activate their account on the sign-in screen.
+          </p>
+          <form id="addInviteForm" style="display:flex; flex-direction:column; gap:8px;">
+            <div class="form-grid-2">
+              <input id="inviteEmailInput" class="text-input" type="email" required placeholder="tester@example.com" />
+              <select id="inviteRoleSelect" class="select-input">
+                <option value="member">Member</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <input id="inviteNotesInput" class="text-input" type="text" placeholder="Optional note (e.g., 10U Assistant Coach)" />
+              <button type="submit" class="btn btn-navy" style="flex-shrink:0;">+ Invite</button>
+            </div>
+          </form>
+          <div id="invitesListContainer" style="display:flex; flex-direction:column; gap:6px; max-height:200px; overflow-y:auto;"></div>
+        </div>
+
+        <div class="modal-actions" style="border-top:1px solid var(--slate-100); padding-top:12px;">
+          <button id="btnModalSignOut" type="button" class="btn btn-danger-ghost" style="margin-right:auto;">Sign Out</button>
+          <button type="button" class="btn btn-outline" data-close="accountModal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- MODAL: In-App Delete Confirmation -->
   <div id="confirmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
     <div class="modal-box" style="max-width: 400px;">
@@ -1725,12 +2160,15 @@
     </div>
   </div>
 
+  </div><!-- /#appShell -->
+
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite">
     <span class="toast-dot"></span>
     <span id="toastText">Saved</span>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js" crossorigin="anonymous"></script>
   <script>
     (function () {
       "use strict";
@@ -3774,25 +4212,179 @@
         }
       }
 
+      var SUPABASE_CONFIG = {
+        url: "https://xawmavdmxpxzbweondqf.supabase.co",
+        publishableKey: "sb_publishable_Nj7-_fO4GDT6_QRGvzRJIA_Cqa5wCEa"
+      };
+
+      var supabaseClient = null;
+      if (window.supabase && typeof window.supabase.createClient === "function") {
+        supabaseClient = window.supabase.createClient(
+          SUPABASE_CONFIG.url,
+          SUPABASE_CONFIG.publishableKey,
+          {
+            auth: {
+              persistSession: true,
+              autoRefreshToken: true,
+              detectSessionInUrl: true
+            }
+          }
+        );
+      }
+
+      var authState = {
+        user: null,
+        email: "",
+        displayName: "",
+        isAdmin: false,
+        inviteOnly: true,
+        cloudStatus: "idle", // idle | saving | synced | error
+        lastCloudSyncAt: null,
+        hasPendingCloudSave: false,
+        pendingSaveTimer: null,
+        recoveryMode: false,
+        appRevealed: false
+      };
+
+      function getAppRedirectUrl() {
+        try {
+          return window.location.origin + window.location.pathname;
+        } catch (e) {
+          return "https://mdandurand2112.github.io/FL_TravelBall_Hub/florida_travelball_hub.html";
+        }
+      }
+
+      function getUserCacheKey(uid) {
+        return "flTravelHub_profileCache_" + uid;
+      }
+
+      function updateCloudSyncUI() {
+        var dot = document.getElementById("cloudSyncDot");
+        var txt = document.getElementById("cloudSyncText");
+        var meta = document.getElementById("acctSyncMeta");
+        var label = document.getElementById("headerUserLabel");
+        var adminPill = document.getElementById("headerAdminPill");
+        var statusText = document.getElementById("storageStatusText");
+
+        if (label) {
+          label.textContent = authState.displayName || authState.email || "";
+        }
+        if (adminPill) {
+          adminPill.style.display = authState.isAdmin ? "inline-block" : "none";
+        }
+        if (dot) {
+          dot.classList.remove("saving", "error");
+          if (authState.cloudStatus === "saving") dot.classList.add("saving");
+          else if (authState.cloudStatus === "error") dot.classList.add("error");
+        }
+        if (txt) {
+          if (authState.cloudStatus === "saving") txt.textContent = "Saving...";
+          else if (authState.cloudStatus === "error") txt.textContent = "Sync pending";
+          else txt.textContent = "Cloud synced";
+        }
+        if (meta) {
+          if (authState.cloudStatus === "error") {
+            meta.textContent = "Offline / sync failed — changes cached locally and will retry";
+          } else if (authState.lastCloudSyncAt) {
+            meta.textContent = "Profile synced: " + formatSyncTimestamp(authState.lastCloudSyncAt);
+          } else {
+            meta.textContent = "Synced across all browsers";
+          }
+        }
+        if (statusText && authState.user) {
+          statusText.textContent = "Signed in as " + authState.email + " — rosters & pool players auto-sync to your cloud profile.";
+        }
+      }
+
+      function saveUserLocalCache() {
+        if (!authState.user) return true;
+        var res = safeSet(getUserCacheKey(authState.user.id), {
+          displayName: authState.displayName,
+          teams: state.teams,
+          poolPlayers: state.poolPlayers,
+          cachedAt: new Date().toISOString()
+        });
+        return res.ok;
+      }
+
+      function flushCloudProfileSave(opts) {
+        var manual = Boolean(opts && opts.manual);
+        if (!supabaseClient || !authState.user) return Promise.resolve(false);
+        if (authState.pendingSaveTimer) {
+          clearTimeout(authState.pendingSaveTimer);
+          authState.pendingSaveTimer = null;
+        }
+        authState.cloudStatus = "saving";
+        updateCloudSyncUI();
+
+        var payload = {
+          user_id: authState.user.id,
+          email: authState.email,
+          display_name: authState.displayName || "",
+          teams: state.teams,
+          pool_players: state.poolPlayers
+        };
+
+        return supabaseClient
+          .from("user_profiles")
+          .upsert(payload, { onConflict: "user_id" })
+          .select("updated_at")
+          .single()
+          .then(function (res) {
+            if (res.error) throw res.error;
+            authState.cloudStatus = "synced";
+            authState.hasPendingCloudSave = false;
+            authState.lastCloudSyncAt = (res.data && res.data.updated_at) || new Date().toISOString();
+            updateCloudSyncUI();
+            if (manual) showToast("Profile synced to cloud!");
+            return true;
+          })
+          .catch(function (err) {
+            authState.cloudStatus = "error";
+            authState.hasPendingCloudSave = true;
+            updateCloudSyncUI();
+            if (manual) {
+              showToast("Cloud sync failed: " + (err && err.message ? err.message : "check connection"), "error");
+            }
+            return false;
+          });
+      }
+
+      function queueCloudProfileSave() {
+        if (!authState.user) return;
+        authState.hasPendingCloudSave = true;
+        authState.cloudStatus = "saving";
+        updateCloudSyncUI();
+        if (authState.pendingSaveTimer) clearTimeout(authState.pendingSaveTimer);
+        authState.pendingSaveTimer = setTimeout(function () {
+          authState.pendingSaveTimer = null;
+          flushCloudProfileSave({ manual: false });
+        }, 400);
+      }
+
       function saveTeams() {
         for (var i = 0; i < state.teams.length; i++) {
           ensureTeamSnapshots(state.teams[i]);
         }
-        var res = safeSet(STORAGE_KEYS.teams, state.teams);
+        var ok = authState.user ? saveUserLocalCache() : safeSet(STORAGE_KEYS.teams, state.teams).ok;
         updateNavCounts();
-        if (!res.ok) {
+        if (authState.user) {
+          queueCloudProfileSave();
+        } else if (!ok) {
           showToast("Saved in memory only — export a JSON backup to keep changes.", "error");
         }
-        return res.ok;
+        return true;
       }
 
       function savePool() {
-        var res = safeSet(STORAGE_KEYS.pool, state.poolPlayers);
+        var ok = authState.user ? saveUserLocalCache() : safeSet(STORAGE_KEYS.pool, state.poolPlayers).ok;
         updateNavCounts();
-        if (!res.ok) {
+        if (authState.user) {
+          queueCloudProfileSave();
+        } else if (!ok) {
           showToast("Saved in memory only — export a JSON backup to keep changes.", "error");
         }
-        return res.ok;
+        return true;
       }
 
       function updateNavCounts() {
@@ -3975,7 +4567,12 @@
         }
       }
 
+      function isSupabaseAuthHash(hashStr) {
+        return /(access_token=|refresh_token=|type=recovery|type=invite|error_description=)/i.test(hashStr || "");
+      }
+
       function applyHashRoute() {
+        if (isSupabaseAuthHash(window.location.hash)) return;
         var raw = (window.location.hash || "").replace(/^#/, "");
         var parts = raw.split("/");
         var route = parts[0] || "tournaments";
@@ -5433,18 +6030,34 @@
           });
         }
 
-        // Cross-tab localStorage sync
+        // Cross-tab localStorage sync (scoped to active user)
         window.addEventListener("storage", function (ev) {
-          if (ev.key === STORAGE_KEYS.teams) {
-            state.teams = loadTeamsFromStorage();
-            updateNavCounts();
-            renderActiveView();
-            showToast("Synced team updates from another tab.");
-          } else if (ev.key === STORAGE_KEYS.pool) {
-            state.poolPlayers = loadPoolFromStorage();
-            updateNavCounts();
-            renderActiveView();
-            showToast("Synced pool updates from another tab.");
+          if (!authState.user) return;
+          if (ev.key === getUserCacheKey(authState.user.id) && ev.newValue) {
+            try {
+              var parsed = JSON.parse(ev.newValue);
+              var tClean = sanitizeTeamsList(parsed.teams);
+              var pClean = sanitizePoolList(parsed.poolPlayers);
+              if (tClean !== null) state.teams = tClean;
+              if (pClean !== null) state.poolPlayers = pClean;
+              if (typeof parsed.displayName === "string") authState.displayName = parsed.displayName;
+              updateNavCounts();
+              updateCloudSyncUI();
+              renderActiveView();
+              showToast("Synced profile updates from another tab.");
+            } catch (ignore) {}
+          }
+        });
+
+        // Retry pending cloud sync when browser regains connection & flush on exit
+        window.addEventListener("online", function () {
+          if (authState.user && authState.hasPendingCloudSave) {
+            flushCloudProfileSave({ manual: false });
+          }
+        });
+        window.addEventListener("pagehide", function () {
+          if (authState.user && authState.hasPendingCloudSave) {
+            flushCloudProfileSave({ manual: false });
           }
         });
 
@@ -5473,12 +6086,636 @@
           });
         }
 
-        if (window.location.hash) {
-          applyHashRoute();
-        } else {
-          renderActiveView();
-          syncHash(true);
+        // ===================================================================
+        // 11. SUPABASE INVITE-ONLY AUTH & CLOUD PROFILE BOOTSTRAP
+        // ===================================================================
+        function showAuthAlert(msg, type) {
+          var box = document.getElementById("authAlert");
+          if (!box) return;
+          if (!msg) {
+            box.className = "auth-alert";
+            box.textContent = "";
+            return;
+          }
+          box.className = "auth-alert show " + (type || "info");
+          box.textContent = msg;
         }
+
+        function setAuthGateModeUI() {
+          var badge = document.getElementById("authModeBadge");
+          var tabUp = document.getElementById("tabBtnSignUp");
+          var submitUp = document.getElementById("btnSignUpSubmit");
+          var hint = document.getElementById("signUpHint");
+          var emailLbl = document.querySelector('label[for="signUpEmail"]');
+          var toggleBtn = document.getElementById("btnToggleInviteMode");
+
+          if (authState.inviteOnly) {
+            if (badge) badge.textContent = "Invite-Only Beta";
+            if (tabUp) tabUp.textContent = "Activate Invite";
+            if (submitUp) submitUp.textContent = "Activate Account";
+            if (emailLbl) emailLbl.textContent = "Invited Email Address";
+            if (hint) hint.textContent = "Only invited emails can access the app during invite-only testing.";
+            if (toggleBtn) toggleBtn.textContent = "Mode: Invite-Only";
+          } else {
+            if (badge) badge.textContent = "Account Required";
+            if (tabUp) tabUp.textContent = "Create Account";
+            if (submitUp) submitUp.textContent = "Create Account";
+            if (emailLbl) emailLbl.textContent = "Email Address";
+            if (hint) hint.textContent = "Create a free profile to sync your teams and rosters on any device.";
+            if (toggleBtn) toggleBtn.textContent = "Mode: Public Registration";
+          }
+        }
+
+        function showAuthView(viewName) {
+          var loading = document.getElementById("authLoadingState");
+          var mainViews = document.getElementById("authMainViews");
+          var tabsBar = document.querySelector(".auth-tabs");
+          var fIn = document.getElementById("signInForm");
+          var fUp = document.getElementById("signUpForm");
+          var fReset = document.getElementById("resetPasswordForm");
+          var fNewPw = document.getElementById("setNewPasswordForm");
+          var tIn = document.getElementById("tabBtnSignIn");
+          var tUp = document.getElementById("tabBtnSignUp");
+
+          if (loading) loading.style.display = viewName === "loading" ? "block" : "none";
+          if (mainViews) mainViews.style.display = viewName === "loading" ? "none" : "block";
+          if (tabsBar) tabsBar.style.display = (viewName === "signin" || viewName === "signup") ? "grid" : "none";
+          if (fIn) fIn.style.display = viewName === "signin" ? "flex" : "none";
+          if (fUp) fUp.style.display = viewName === "signup" ? "flex" : "none";
+          if (fReset) fReset.style.display = viewName === "reset" ? "flex" : "none";
+          if (fNewPw) fNewPw.style.display = viewName === "setpassword" ? "flex" : "none";
+
+          if (tIn) {
+            tIn.classList.toggle("active", viewName === "signin");
+            tIn.setAttribute("aria-selected", viewName === "signin" ? "true" : "false");
+          }
+          if (tUp) {
+            tUp.classList.toggle("active", viewName === "signup");
+            tUp.setAttribute("aria-selected", viewName === "signup" ? "true" : "false");
+          }
+        }
+
+        function showGateScreen(viewName, alertMsg, alertType) {
+          authState.appRevealed = false;
+          var gate = document.getElementById("authGate");
+          var shell = document.getElementById("appShell");
+          if (shell) shell.style.display = "none";
+          if (gate) gate.style.display = "flex";
+          showAuthView(viewName || "signin");
+          if (alertMsg !== undefined) showAuthAlert(alertMsg, alertType);
+        }
+
+        function revealAppShell() {
+          authState.appRevealed = true;
+          var gate = document.getElementById("authGate");
+          var shell = document.getElementById("appShell");
+          if (gate) gate.style.display = "none";
+          if (shell) shell.style.display = "block";
+          updateNavCounts();
+          updateCloudSyncUI();
+          if (window.location.hash && !isSupabaseAuthHash(window.location.hash)) {
+            applyHashRoute();
+          } else {
+            renderActiveView();
+            syncHash(true);
+          }
+        }
+
+        function refreshInviteOnlySetting() {
+          if (!supabaseClient) return Promise.resolve(true);
+          return supabaseClient
+            .from("app_settings")
+            .select("invite_only")
+            .eq("id", 1)
+            .maybeSingle()
+            .then(function (res) {
+              if (!res.error && res.data && typeof res.data.invite_only === "boolean") {
+                authState.inviteOnly = res.data.invite_only;
+              }
+              setAuthGateModeUI();
+              return authState.inviteOnly;
+            })
+            .catch(function () {
+              setAuthGateModeUI();
+              return authState.inviteOnly;
+            });
+        }
+
+        function getLegacyLocalDataForMigration() {
+          var rawT = safeGet(STORAGE_KEYS.teams, null, LEGACY_KEYS.teams);
+          var rawP = safeGet(STORAGE_KEYS.pool, [], LEGACY_KEYS.pool);
+          var cleanT = sanitizeTeamsList(rawT);
+          var cleanP = sanitizePoolList(rawP) || [];
+          var hasCustomLocal = false;
+          if (cleanT && cleanT.length > 0) {
+            if (cleanT.length > 1 || cleanT[0].id !== "team-sample-1" || cleanT[0].name !== "Sample 10U Squad" || cleanT[0].roster.length !== 2) {
+              hasCustomLocal = true;
+            }
+          }
+          if (cleanP.length > 0) hasCustomLocal = true;
+          return {
+            hasCustomLocal: hasCustomLocal,
+            teams: cleanT && cleanT.length > 0 ? cleanT : cloneDefaultTeams(),
+            poolPlayers: cleanP
+          };
+        }
+
+        function handleAuthenticatedUser(user) {
+          if (!user || !supabaseClient) {
+            showGateScreen("signin");
+            return Promise.resolve();
+          }
+
+          var userEmail = (user.email || "").trim().toLowerCase();
+          authState.user = user;
+          authState.email = userEmail;
+
+          return refreshInviteOnlySetting()
+            .then(function () {
+              return supabaseClient
+                .from("invited_emails")
+                .select("email, role")
+                .eq("email", userEmail)
+                .maybeSingle();
+            })
+            .then(function (invRes) {
+              var inviteRow = (!invRes.error && invRes.data) ? invRes.data : null;
+              authState.isAdmin = Boolean(inviteRow && inviteRow.role === "admin");
+
+              if (authState.inviteOnly && !inviteRow) {
+                // Strictly enforce invite-only access (Postgres RLS also blocks profile access)
+                authState.user = null;
+                authState.email = "";
+                authState.isAdmin = false;
+                return supabaseClient.auth.signOut().then(function () {
+                  showGateScreen(
+                    "signin",
+                    'Access denied for "' + userEmail + '". Florida TravelBall Hub is currently invite-only — ask the organizer to add your email.',
+                    "error"
+                  );
+                });
+              }
+
+              // Load or initialize cloud profile
+              return supabaseClient
+                .from("user_profiles")
+                .select("user_id, email, display_name, teams, pool_players, updated_at")
+                .eq("user_id", user.id)
+                .maybeSingle()
+                .then(function (profRes) {
+                  if (profRes.error) {
+                    throw profRes.error;
+                  }
+                  if (profRes.data) {
+                    var loadedTeams = sanitizeTeamsList(profRes.data.teams);
+                    var loadedPool = sanitizePoolList(profRes.data.pool_players);
+                    state.teams = loadedTeams !== null ? loadedTeams : [];
+                    state.poolPlayers = loadedPool !== null ? loadedPool : [];
+                    authState.displayName = profRes.data.display_name || (user.user_metadata && user.user_metadata.display_name) || "";
+                    authState.lastCloudSyncAt = profRes.data.updated_at || new Date().toISOString();
+                    authState.cloudStatus = "synced";
+                    saveUserLocalCache();
+                    revealAppShell();
+                    return;
+                  }
+
+                  // Brand-new profile: migrate any existing local rosters/pool players cleanly
+                  var localData = getLegacyLocalDataForMigration();
+                  state.teams = localData.teams;
+                  state.poolPlayers = localData.poolPlayers;
+                  authState.displayName = (user.user_metadata && user.user_metadata.display_name) || "";
+                  saveUserLocalCache();
+                  return flushCloudProfileSave({ manual: false }).then(function () {
+                    revealAppShell();
+                    if (localData.hasCustomLocal) {
+                      showToast("Existing local rosters migrated to your cloud profile!");
+                    }
+                  });
+                });
+            })
+            .catch(function (err) {
+              // Offline fallback if cached profile exists for this user
+              var cached = safeGet(getUserCacheKey(user.id), null);
+              if (cached && typeof cached === "object") {
+                state.teams = sanitizeTeamsList(cached.teams) || cloneDefaultTeams();
+                state.poolPlayers = sanitizePoolList(cached.poolPlayers) || [];
+                authState.displayName = cached.displayName || "";
+                authState.cloudStatus = "error";
+                revealAppShell();
+                showToast("Offline mode — showing cached cloud profile.", "warn");
+              } else {
+                showGateScreen(
+                  "signin",
+                  "Could not verify account access: " + (err && err.message ? err.message : "network error"),
+                  "error"
+                );
+              }
+            });
+        }
+
+        function loadAdminInvitesList() {
+          var container = document.getElementById("invitesListContainer");
+          if (!container || !supabaseClient || !authState.isAdmin) return;
+          container.innerHTML = '<div style="font-size:0.8rem; color:var(--slate-500);">Loading invites...</div>';
+          supabaseClient
+            .from("invited_emails")
+            .select("email, role, notes, created_at")
+            .order("created_at", { ascending: true })
+            .then(function (res) {
+              if (res.error) {
+                container.innerHTML = '<div style="font-size:0.8rem; color:var(--rose-600);">Could not load invites.</div>';
+                return;
+              }
+              var rows = res.data || [];
+              if (rows.length === 0) {
+                container.innerHTML = '<div style="font-size:0.8rem; color:var(--slate-500);">No invited emails yet.</div>';
+                return;
+              }
+              var html = "";
+              for (var i = 0; i < rows.length; i++) {
+                var r = rows[i];
+                var isSelf = r.email === authState.email;
+                html +=
+                  '<div class="invite-row">' +
+                    '<div class="invite-row-info">' +
+                      '<div class="invite-row-email">' + escapeHtml(r.email) + '</div>' +
+                      '<div class="invite-row-meta">' +
+                        escapeHtml(r.role.toUpperCase()) +
+                        (r.notes ? " &bull; " + escapeHtml(r.notes) : "") +
+                        (isSelf ? " &bull; (You)" : "") +
+                      '</div>' +
+                    '</div>' +
+                    (isSelf
+                      ? ""
+                      : '<button type="button" class="btn btn-danger-ghost" data-revoke-invite="' + escapeHtml(r.email) + '">Revoke</button>') +
+                  '</div>';
+              }
+              container.innerHTML = html;
+
+              var revBtns = container.querySelectorAll("[data-revoke-invite]");
+              for (var rb = 0; rb < revBtns.length; rb++) {
+                revBtns[rb].addEventListener("click", function () {
+                  var targetEmail = this.getAttribute("data-revoke-invite");
+                  openConfirmModal(
+                    'Revoke invite access for "' + targetEmail + '"?',
+                    function () {
+                      supabaseClient
+                        .from("invited_emails")
+                        .delete()
+                        .eq("email", targetEmail)
+                        .then(function (delRes) {
+                          if (delRes.error) {
+                            showToast("Could not revoke invite: " + delRes.error.message, "error");
+                          } else {
+                            showToast("Revoked " + targetEmail);
+                            loadAdminInvitesList();
+                          }
+                        });
+                    },
+                    { title: "Revoke Invite", confirmText: "Revoke" }
+                  );
+                });
+              }
+            });
+        }
+
+        function openAccountModal() {
+          if (!authState.user) return;
+          document.getElementById("acctEmailDisplay").textContent = authState.email;
+          document.getElementById("profileDisplayName").value = authState.displayName || "";
+          document.getElementById("accountNewPassword").value = "";
+          var adminPanel = document.getElementById("adminInvitesPanel");
+          if (adminPanel) {
+            adminPanel.style.display = authState.isAdmin ? "flex" : "none";
+          }
+          setAuthGateModeUI();
+          updateCloudSyncUI();
+          openModal("accountModal");
+          if (authState.isAdmin) loadAdminInvitesList();
+        }
+
+        function performSignOut() {
+          if (!supabaseClient) return;
+          var finish = function () {
+            supabaseClient.auth.signOut().then(function () {
+              authState.user = null;
+              authState.email = "";
+              authState.displayName = "";
+              authState.isAdmin = false;
+              authState.hasPendingCloudSave = false;
+              state.teams = [];
+              state.poolPlayers = [];
+              state.selectedTeamId = null;
+              state.selectedTournamentId = null;
+              closeModal("accountModal");
+              showGateScreen("signin", "You have been signed out.", "info");
+            });
+          };
+          if (authState.hasPendingCloudSave) {
+            flushCloudProfileSave({ manual: false }).then(finish);
+          } else {
+            finish();
+          }
+        }
+
+        // Bind Auth Gate UI events
+        var authTabs = document.querySelectorAll("[data-auth-tab]");
+        for (var at = 0; at < authTabs.length; at++) {
+          authTabs[at].addEventListener("click", function () {
+            showAuthAlert("");
+            showAuthView(this.getAttribute("data-auth-tab"));
+          });
+        }
+
+        var btnShowReset = document.getElementById("btnShowReset");
+        if (btnShowReset) {
+          btnShowReset.addEventListener("click", function () {
+            showAuthAlert("");
+            document.getElementById("resetEmail").value = document.getElementById("signInEmail").value.trim();
+            showAuthView("reset");
+          });
+        }
+        var btnBackToSignIn = document.getElementById("btnBackToSignIn");
+        if (btnBackToSignIn) {
+          btnBackToSignIn.addEventListener("click", function () {
+            showAuthAlert("");
+            showAuthView("signin");
+          });
+        }
+
+        document.getElementById("signInForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient) {
+            showAuthAlert("Authentication service could not load. Please check your internet connection and refresh.", "error");
+            return;
+          }
+          var email = document.getElementById("signInEmail").value.trim().toLowerCase();
+          var password = document.getElementById("signInPassword").value;
+          var btn = document.getElementById("btnSignInSubmit");
+          btn.disabled = true;
+          btn.textContent = "Signing in...";
+          showAuthAlert("");
+
+          supabaseClient.auth.signInWithPassword({ email: email, password: password })
+            .then(function (res) {
+              btn.disabled = false;
+              btn.textContent = "Sign In";
+              if (res.error) {
+                showAuthAlert(res.error.message || "Invalid email or password.", "error");
+                return;
+              }
+              if (res.data && res.data.user) {
+                handleAuthenticatedUser(res.data.user);
+              }
+            })
+            .catch(function () {
+              btn.disabled = false;
+              btn.textContent = "Sign In";
+              showAuthAlert("Network error while signing in. Please try again.", "error");
+            });
+        });
+
+        document.getElementById("signUpForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient) {
+            showAuthAlert("Authentication service could not load. Please check your internet connection and refresh.", "error");
+            return;
+          }
+          var name = document.getElementById("signUpName").value.trim();
+          var email = document.getElementById("signUpEmail").value.trim().toLowerCase();
+          var password = document.getElementById("signUpPassword").value;
+          if (!name) {
+            showAuthAlert("Please enter your display name.", "error");
+            return;
+          }
+          var btn = document.getElementById("btnSignUpSubmit");
+          btn.disabled = true;
+          btn.textContent = "Creating account...";
+          showAuthAlert("");
+
+          supabaseClient.auth.signUp({
+            email: email,
+            password: password,
+            options: {
+              data: { display_name: name },
+              emailRedirectTo: getAppRedirectUrl()
+            }
+          }).then(function (res) {
+            btn.disabled = false;
+            setAuthGateModeUI();
+            if (res.error) {
+              showAuthAlert(res.error.message || "Could not create account.", "error");
+              return;
+            }
+            if (res.data && res.data.session && res.data.user) {
+              handleAuthenticatedUser(res.data.user);
+            } else {
+              showAuthAlert(
+                "Account created! Check your email (" + email + ") for a confirmation link, then sign in.",
+                "success"
+              );
+              document.getElementById("signInEmail").value = email;
+              showAuthView("signin");
+            }
+          }).catch(function () {
+            btn.disabled = false;
+            setAuthGateModeUI();
+            showAuthAlert("Network error while creating account.", "error");
+          });
+        });
+
+        document.getElementById("resetPasswordForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient) return;
+          var email = document.getElementById("resetEmail").value.trim().toLowerCase();
+          var btn = document.getElementById("btnResetSubmit");
+          btn.disabled = true;
+          btn.textContent = "Sending...";
+          showAuthAlert("");
+          supabaseClient.auth.resetPasswordForEmail(email, { redirectTo: getAppRedirectUrl() })
+            .then(function (res) {
+              btn.disabled = false;
+              btn.textContent = "Send Password Reset Link";
+              if (res.error) {
+                showAuthAlert(res.error.message || "Could not send reset email.", "error");
+              } else {
+                showAuthAlert("If an account exists for " + email + ", a reset link has been emailed.", "success");
+                showAuthView("signin");
+              }
+            });
+        });
+
+        document.getElementById("setNewPasswordForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient) return;
+          var pw = document.getElementById("newRecoveryPassword").value;
+          var btn = document.getElementById("btnSetPasswordSubmit");
+          btn.disabled = true;
+          btn.textContent = "Saving...";
+          supabaseClient.auth.updateUser({ password: pw }).then(function (res) {
+            btn.disabled = false;
+            btn.textContent = "Save Password & Continue";
+            if (res.error) {
+              showAuthAlert(res.error.message || "Could not update password.", "error");
+              return;
+            }
+            authState.recoveryMode = false;
+            showToast("Password saved!");
+            if (res.data && res.data.user) {
+              handleAuthenticatedUser(res.data.user);
+            } else {
+              showAuthView("signin");
+            }
+          });
+        });
+
+        // Header & Account Modal bindings
+        document.getElementById("btnOpenAccount").addEventListener("click", openAccountModal);
+        document.getElementById("btnQuickSignOut").addEventListener("click", performSignOut);
+        document.getElementById("btnModalSignOut").addEventListener("click", performSignOut);
+        document.getElementById("btnForceCloudSync").addEventListener("click", function () {
+          flushCloudProfileSave({ manual: true });
+        });
+
+        document.getElementById("profileNameForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var val = document.getElementById("profileDisplayName").value.trim();
+          authState.displayName = val;
+          saveUserLocalCache();
+          flushCloudProfileSave({ manual: false }).then(function (ok) {
+            if (ok) showToast("Display name updated!");
+          });
+        });
+
+        document.getElementById("changePasswordForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient) return;
+          var pwInput = document.getElementById("accountNewPassword");
+          var pw = pwInput.value;
+          if (!pw || pw.length < 8) {
+            showToast("Password must be at least 8 characters.", "warn");
+            pwInput.focus();
+            return;
+          }
+          supabaseClient.auth.updateUser({ password: pw }).then(function (res) {
+            if (res.error) {
+              showToast(res.error.message || "Could not update password.", "error");
+            } else {
+              pwInput.value = "";
+              showToast("Password updated!");
+            }
+          });
+        });
+
+        document.getElementById("btnToggleInviteMode").addEventListener("click", function () {
+          if (!supabaseClient || !authState.isAdmin) return;
+          var nextVal = !authState.inviteOnly;
+          var label = nextVal ? "Invite-Only (testing)" : "Open Public Registration";
+          openConfirmModal(
+            "Switch app access mode to " + label + "?",
+            function () {
+              supabaseClient
+                .from("app_settings")
+                .update({ invite_only: nextVal })
+                .eq("id", 1)
+                .then(function (res) {
+                  if (res.error) {
+                    showToast("Failed to update access mode: " + res.error.message, "error");
+                  } else {
+                    authState.inviteOnly = nextVal;
+                    setAuthGateModeUI();
+                    showToast("Access mode: " + label);
+                  }
+                });
+            },
+            {
+              title: "Change Access Mode",
+              confirmText: "Switch Mode",
+              confirmStyle: "background:var(--navy-900); color:#fff;"
+            }
+          );
+        });
+
+        document.getElementById("addInviteForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!supabaseClient || !authState.isAdmin) return;
+          var emailInput = document.getElementById("inviteEmailInput");
+          var roleSelect = document.getElementById("inviteRoleSelect");
+          var notesInput = document.getElementById("inviteNotesInput");
+          var targetEmail = emailInput.value.trim().toLowerCase();
+          if (!targetEmail || targetEmail.indexOf("@") === -1) {
+            emailInput.focus();
+            showToast("Enter a valid email address.", "warn");
+            return;
+          }
+          supabaseClient
+            .from("invited_emails")
+            .upsert(
+              {
+                email: targetEmail,
+                role: roleSelect.value || "member",
+                notes: notesInput.value.trim(),
+                invited_by: authState.user.id
+              },
+              { onConflict: "email" }
+            )
+            .then(function (res) {
+              if (res.error) {
+                showToast("Could not add invite: " + res.error.message, "error");
+              } else {
+                emailInput.value = "";
+                notesInput.value = "";
+                showToast("Invited " + targetEmail + "!");
+                loadAdminInvitesList();
+              }
+            });
+        });
+
+        // Boot Supabase Auth session check
+        if (!supabaseClient) {
+          showGateScreen(
+            "signin",
+            "Could not load authentication library. Check your internet connection and reload.",
+            "error"
+          );
+          return;
+        }
+
+        var initialHash = window.location.hash || "";
+        var arrivedFromRecoveryOrInvite = /type=(recovery|invite)/i.test(initialHash);
+
+        supabaseClient.auth.onAuthStateChange(function (event, session) {
+          if (event === "PASSWORD_RECOVERY") {
+            authState.recoveryMode = true;
+            showGateScreen("setpassword", "Please set a password for your account.", "info");
+          } else if (event === "SIGNED_IN" && session && session.user && !authState.recoveryMode && !authState.appRevealed) {
+            if (arrivedFromRecoveryOrInvite) {
+              arrivedFromRecoveryOrInvite = false;
+              authState.recoveryMode = true;
+              showGateScreen("setpassword", "Welcome! Choose a password to finish setting up your account.", "info");
+            } else {
+              handleAuthenticatedUser(session.user);
+            }
+          } else if (event === "SIGNED_OUT" && authState.appRevealed) {
+            showGateScreen("signin");
+          }
+        });
+
+        refreshInviteOnlySetting().then(function () {
+          return supabaseClient.auth.getSession();
+        }).then(function (res) {
+          var session = res && res.data ? res.data.session : null;
+          if (arrivedFromRecoveryOrInvite && session && session.user) {
+            authState.recoveryMode = true;
+            showGateScreen("setpassword", "Welcome! Choose a password to finish setting up your account.", "info");
+          } else if (session && session.user) {
+            handleAuthenticatedUser(session.user);
+          } else {
+            showGateScreen("signin");
+          }
+        }).catch(function () {
+          showGateScreen("signin", "Unable to reach authentication server. Please try again.", "error");
+        });
       }
 
       if (document.readyState === "loading") {
