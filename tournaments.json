@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T18:27:12Z",
-  "updatedAt": "2026-12-25T17:41:02Z",
+  "checkedAt": "2026-12-26T00:26:23Z",
+  "updatedAt": "2026-12-26T00:26:23Z",
   "source": "github-actions-sync",
   "leagues": [
     {
@@ -791,105 +791,9 @@
           "Typical run rules: 15 after 3, 10 after 4, 8 after 5."
         ]
       },
-      "lastSyncedAt": "2026-12-25T18:27:12Z",
+      "lastSyncedAt": "2026-12-26T00:26:23Z",
       "syncStatus": "ok",
       "tournaments": [
-        {
-          "id": "pg-2026-12-11-10u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "10U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "10U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139873"
-        },
-        {
-          "id": "pg-2026-12-11-11u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "11U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "11U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139874"
-        },
-        {
-          "id": "pg-2026-12-11-12u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "12U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "12U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139875"
-        },
-        {
-          "id": "pg-2026-12-11-13u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "13U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "13U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139876"
-        },
-        {
-          "id": "pg-2026-12-11-14u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "14U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "14U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139877"
-        },
-        {
-          "id": "pg-2026-12-11-2026-pg-east-christmas-bash",
-          "sortDate": "2026-12-11",
-          "name": "2026 PG East Christmas Bash (OPEN)",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Fort Myers Complexes",
-          "city": "Fort Myers, FL",
-          "region": "South FL",
-          "ages": "11U–14U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=23308"
-        },
-        {
-          "id": "pg-2026-12-11-2026-pg-youth-world-champion",
-          "sortDate": "2026-12-11",
-          "name": "2026 PG Youth World Championships",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Sanford Complexes",
-          "city": "Sanford, FL",
-          "region": "Central",
-          "ages": "9U–14U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=22712"
-        },
-        {
-          "id": "pg-2026-12-11-9u-open-event-info",
-          "sortDate": "2026-12-11",
-          "name": "9U (Open) Event Info",
-          "dates": "Dec 11–13, 2026",
-          "venue": "Central FL Facilities Sanford Complexes",
-          "city": "Central FL Facilities Sanford, FL",
-          "region": "Central",
-          "ages": "9U",
-          "fee": "",
-          "sourceUrl": "https://www.perfectgame.org/Events/Default.aspx?event=139872"
-        },
         {
           "id": "pg-2026-12-15-10u-aa-event-info",
           "sortDate": "2026-12-15",
