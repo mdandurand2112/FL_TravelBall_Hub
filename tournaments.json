@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T06:27:21Z",
+  "checkedAt": "2026-12-26T12:24:50Z",
   "updatedAt": "2026-12-26T00:26:23Z",
   "source": "github-actions-sync",
   "leagues": [
@@ -456,7 +456,7 @@
           "sourceUrl": "https://play.gsabaseball.org/"
         }
       ],
-      "syncNote": "No parseable events returned; retained last known good schedule."
+      "syncNote": "Fetch error: ConnectTimeout"
     },
     {
       "id": "gob",
@@ -705,7 +705,7 @@
           "sourceUrl": "https://play.greaterorlandobaseball.com/season/2027-spring-summer"
         }
       ],
-      "syncNote": "No parseable events returned; retained last known good schedule."
+      "syncNote": "Fetch error: ConnectTimeout"
     },
     {
       "id": "ncs",
@@ -791,7 +791,7 @@
           "Typical run rules: 15 after 3, 10 after 4, 8 after 5."
         ]
       },
-      "lastSyncedAt": "2026-12-26T06:27:21Z",
+      "lastSyncedAt": "2026-12-26T12:24:50Z",
       "syncStatus": "ok",
       "tournaments": [
         {
@@ -1559,7 +1559,7 @@
           "sourceUrl": "https://flbaseball.usssa.com/events/"
         }
       ],
-      "syncNote": "No parseable events returned; retained last known good schedule."
+      "syncNote": "Fetch error: HTTPError"
     }
   ]
 }
