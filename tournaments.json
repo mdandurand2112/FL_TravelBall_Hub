@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T06:47:30Z",
+  "checkedAt": "2027-01-01T12:33:10Z",
   "updatedAt": "2027-01-01T00:27:05Z",
   "source": "github-actions-sync",
   "leagues": [
@@ -791,7 +791,7 @@
           "Typical run rules: 15 after 3, 10 after 4, 8 after 5."
         ]
       },
-      "lastSyncedAt": "2027-01-01T06:47:30Z",
+      "lastSyncedAt": "2027-01-01T12:33:10Z",
       "syncStatus": "ok",
       "tournaments": [
         {
@@ -2195,7 +2195,7 @@
           "sourceUrl": "https://flbaseball.usssa.com/events/"
         }
       ],
-      "syncNote": "No parseable events returned; retained last known good schedule."
+      "syncNote": "Fetch error: HTTPError"
     }
   ]
 }
