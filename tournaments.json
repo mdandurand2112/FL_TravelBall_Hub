@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T12:33:10Z",
+  "checkedAt": "2027-01-01T18:23:18Z",
   "updatedAt": "2027-01-01T00:27:05Z",
   "source": "github-actions-sync",
   "leagues": [
@@ -791,7 +791,7 @@
           "Typical run rules: 15 after 3, 10 after 4, 8 after 5."
         ]
       },
-      "lastSyncedAt": "2027-01-01T12:33:10Z",
+      "lastSyncedAt": "2027-01-01T18:23:18Z",
       "syncStatus": "ok",
       "tournaments": [
         {
